@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habit Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Habit Tracker</h1>
+  <form id="form" autocomplete="off">
+    <input id="name" placeholder="New habit, e.g. Read 20 minutes" required maxlength="50">
+    <button>Add</button>
+  </form>
+  <ul id="habits"></ul>
+  <p id="empty" hidden>No habits yet. Add one above.</p>
+</main>
+<script src="streak.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

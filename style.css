@@ -1,0 +1,17 @@
+:root{--bg:#f4f8f5;--card:#fff;--text:#1c2b22;--muted:#66786d;--accent:#1f9d55;--line:#dfe9e2}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--text:#e6f0e9;--muted:#8da396;--line:#26332a}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text)}
+main{max-width:600px;margin:0 auto;padding:24px 16px}
+form{display:flex;gap:8px;margin-bottom:16px}
+input{flex:1;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+button{padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:#fff;font:inherit;cursor:pointer}
+ul{list-style:none;padding:0;margin:0}
+li{background:var(--card);border-radius:12px;padding:14px;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.meta{color:var(--muted);font-size:.85rem}
+.week{display:flex;gap:6px;margin-top:10px}
+.day{flex:1;text-align:center;font-size:.7rem;color:var(--muted)}
+.day button{display:block;width:100%;margin-top:4px;padding:8px 0;background:var(--line);color:var(--text)}
+.day button.done{background:var(--accent);color:#fff}
+.del{background:transparent;color:var(--muted);padding:4px 8px}
